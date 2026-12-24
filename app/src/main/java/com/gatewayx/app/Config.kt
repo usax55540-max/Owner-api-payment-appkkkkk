@@ -2,7 +2,7 @@ package com.gatewayx.app
 
 object Config {
     // Apne server ka HTTPS URL yaha daalo (bina last slash ke)
-    const val SERVER_URL = "https://paymentgatewayapix.apps.bot-hosting.cloud"
+    const val SERVER_URL = "https://owner-pannel-01-payment-gateway.onrender.com"
     const val TELEGRAM_URL = "https://t.me/iflexxcoding_expert"
 
     // Sample SMS jo bank ke format ke roop me dikhaya jayega
